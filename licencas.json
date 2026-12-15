@@ -1,9 +1,13 @@
 {
   "dados": {
     "tipo": "licencas",
-    "emitido_em": "2026-12-04T12:31:44Z",
+    "emitido_em": "2026-12-15T14:24:50Z",
     "licencas": {
       "48E4-CE03-6F34": {
+        "status": "ATIVO",
+        "ate": ""
+      },
+      "7373-0D51-089C": {
         "status": "ATIVO",
         "ate": ""
       },
@@ -13,5 +17,5 @@
       }
     }
   },
-  "assinatura": "5C2OmJzCZNDHwgza05Tw4QMAVK+hQAGg7C2r43/iwmKiBlJ5xpOObdlBlOWWOcvF/+HJMx72tRBh7yYLkrhUBA=="
+  "assinatura": "6MxwZm82me5b5cylvSXUodNgxRiQPCDkn37+sBktMk0UndVwp+RWhgZUIsRZeoi8s2tCzfl4VphagAFbnOHiBg=="
 }
